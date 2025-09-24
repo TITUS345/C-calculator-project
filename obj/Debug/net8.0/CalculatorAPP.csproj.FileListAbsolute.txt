@@ -1,0 +1,14 @@
+C:\Users\hozy\CalculatorAPP\bin\Debug\net8.0\CalculatorAPP.exe
+C:\Users\hozy\CalculatorAPP\bin\Debug\net8.0\CalculatorAPP.deps.json
+C:\Users\hozy\CalculatorAPP\bin\Debug\net8.0\CalculatorAPP.runtimeconfig.json
+C:\Users\hozy\CalculatorAPP\bin\Debug\net8.0\CalculatorAPP.dll
+C:\Users\hozy\CalculatorAPP\bin\Debug\net8.0\CalculatorAPP.pdb
+C:\Users\hozy\CalculatorAPP\obj\Debug\net8.0\CalculatorAPP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hozy\CalculatorAPP\obj\Debug\net8.0\CalculatorAPP.AssemblyInfoInputs.cache
+C:\Users\hozy\CalculatorAPP\obj\Debug\net8.0\CalculatorAPP.AssemblyInfo.cs
+C:\Users\hozy\CalculatorAPP\obj\Debug\net8.0\CalculatorAPP.csproj.CoreCompileInputs.cache
+C:\Users\hozy\CalculatorAPP\obj\Debug\net8.0\CalculatorAPP.dll
+C:\Users\hozy\CalculatorAPP\obj\Debug\net8.0\refint\CalculatorAPP.dll
+C:\Users\hozy\CalculatorAPP\obj\Debug\net8.0\CalculatorAPP.pdb
+C:\Users\hozy\CalculatorAPP\obj\Debug\net8.0\CalculatorAPP.genruntimeconfig.cache
+C:\Users\hozy\CalculatorAPP\obj\Debug\net8.0\ref\CalculatorAPP.dll
